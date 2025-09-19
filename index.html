@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quiz App</title>
+    <style>
+        .container {
+            width: 400px;
+            margin: 50px auto;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0;
+            text-align: left;
+        }
+        ul li {
+            background: #eee;
+            margin: 8px 0;
+            padding: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        ul li.selected {
+            background-color: #a0d468;
+            color: white;
+        }
+        button {
+            margin: 10px 5px;
+            padding: 10px 20px;
+            border-radius: 10px;
+            border: none;
+            background-color: gold;
+            color: aliceblue;
+            cursor: pointer;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+      
+<div class="container">
+    <h1>Quiz App</h1>
+
+    <p id="question">who is founder of pakistan</p>
+
+    <ul id="quizOption"></ul>
+
+    <button onclick="goToNext()">Next</button>
+    <button onclick="resetQuiz()">Reset</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
